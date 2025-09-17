@@ -1,0 +1,11 @@
+.button {
+  color: #ffffff;
+  border: 0.5px solid rgba(255, 255, 255, 0.151);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.144);
+  cursor: pointer;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.26);
+}
